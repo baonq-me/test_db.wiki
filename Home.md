@@ -3,6 +3,9 @@ Welcome to the test_db wiki!
 # Get salaries of 10 newest employees 
 
 Execution time ~ 1.7 seconds
+`employees` table: ~300K rows
+`salaries` table: ~2.8M rows
+Server: Google Cloud Platform - f1-micro package (1 shared CPU, 0.6GB RAM, 30GB persistence disk)
 
 ```
 # https://stackoverflow.com/questions/12102200/get-records-with-max-value-for-each-group-of-grouped-sql-results
